@@ -1,0 +1,40 @@
+p {
+    font-family:Arial;
+    color: rgb(100, 100, 100);
+    margin-top: 0;
+    margin-bottom: 0;
+    }
+
+.beschriftung_ueber_searchbar{
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.text_entry{
+    font-size: 16px;
+    width: 400px;
+    border-width: 1.5px;
+    border-style: solid;
+    border-color: rgb(100, 100, 100);
+    padding-top: 8px;
+    padding-bottom: 8px;
+    border-radius: 7px;
+    margin-bottom: 20px;
+}
+
+.beschriftung_unter_searchbar{
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.agree_and_join_button{
+    background-color: rgb(15, 113, 210);
+    /*font-weight: bold;*/
+    border: none;
+    color: white;
+    font-size: 20px;
+    width: 420px;
+    border-radius: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}

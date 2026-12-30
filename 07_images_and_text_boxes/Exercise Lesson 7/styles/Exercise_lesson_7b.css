@@ -1,0 +1,11 @@
+    .catpicture {
+            width: 200px;
+            height: 200px;
+            /*border-width: 3px;
+            border: solid;
+            border-color: black;
+            border-radius: 15px;*/
+            
+            object-fit: cover;
+            object-position: center;
+            }
